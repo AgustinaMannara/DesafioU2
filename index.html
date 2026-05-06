@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+      <section id="inicio" class="inicio">
+        <img src="logo.png" alt="logo de la tienda" height="150" width="150">
+        <div class="logo"></div>
+         <div class="barra-de-busqueda">
+          <input type="text" placeholder="Buscar productos" class="barra-de-busqueda">
+        </div>
+      </section>
+    <nav>
+    <ul>
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#comentarios">Comentarios</a>
+      <a href="#MasProductos">Más productos</a>
+      <a href="#contacto">Contacto</a>
+    </ul>
+    </nav>
+    </header>
+
+  <main> 
+    <section id="productos" class="producto-principal">
+        <h1>Libro tapa dura; Heartless, Marissa Meyer </h1>
+      <div class="galeria">
+        <img src="ProductoLibro.webp" alt="Libro Hearless Marissa Meyer" class="imagen-principal" height="300">
+        <figcaption>Imagen principal del producto</figcaption>
+
+        <div class="miniaturas">
+          <img src="ProductoVistaInterior.webp" alt="Vista interior del producto" height="250">
+          <figcaption>Vista del interior del producto</figcaption>
+          <img src="ProductoVistaDetras.webp" alt="Vista trasera del producto" height="250">
+          <figcaption>Vista trasera del producto</figcaption>
+        
+        </div>
+      </div>
+      <div class="info-producto">
+        <p class="estado"> <u>Estado</u>: Nuevo</p>
+    </section>
+    <section class="compra">
+      <p class="precio-anterior"><s>$129.999</s></p>
+      <p class="precio-actual"> Precio Actual: <strong>$99.999</strong>
+        <span class="etiqueta-descuento">23% OFF</span>
+      </p>
+
+      <p>Medios de pago: tarjeta de crédito, débito y cuotas sin interés.</p>
+
+      <button>Comprar</button>
+    </section>
+
+    <section class="ficha-tecnica">
+      <details>
+        <summary>Ficha técnica y descripción</summary>
+
+        <ul>
+          <li>Editorial: Vrya </li>
+          <li>Autor: Meyer, Marissa </li>
+          <li>Tipo de narración: Narrativa</li>
+          <li>Cantidad de páginas: 608</li>
+          <li>Tamaño del libro: Mediano</li>
+          <li>Altura: 21 cm</li>
+          <li>Ancho: 15cm</li>Ancho
+          <h3>Descripción</h3>
+          <p>Descubre "Heartless: Ed.de Lujo. Td - Negra" de Marissa Meyer, una obra cautivadora que te transportará al mágico mundo del País de las Maravillas. Esta edición de lujo, con tapa dura, es perfecta para los amantes de la literatura juvenil. Con 608 páginas de narrativa envolvente, la historia sigue a Catherine, una joven que anhela enamorarse, antes de convertirse en la temida Reina de Corazones. Publicada en 2025 por la editorial V&R, esta novela en español ofrece una perspectiva única sobre los orígenes de uno de los personajes más icónicos de la literatura. Ideal para lectores que buscan una experiencia literaria especial, esta edición no solo es un deleite visual, sino también una invitación a explorar los sentimientos y deseos de su protagonista.</p>
+      </div>
+        </ul>
+      </details>
+    </section>
+
+     <section id="comentarios" class="opiniones">
+      <h3>Opiniones de usuarios</h3>
+
+      <article class="opinion usuario1">
+        <img src="Usuario1.png" alt="Foto de perfil de Usuario1" height="50" width="50">
+        <div>
+          <h4>Ana Martínez</h4>
+          <time datetime="2026-04-12" style="font-size: 12px;">12 de abril de 2026</time>
+          <p>El libro es maravilloso, sin duda una obra de arte, pensé que con solo la pasta dura ya era maravilloso ¡pero también viene ilustrado! fue una sorpresa enorme, sin duda una compra excelente.</p>
+        </div>
+      </article>
+
+      <article class="opinion usuario2">
+        <img src="Usuario2.png" alt="Foto de perfil de usuario2" height="50" width="50">
+        <div>
+          <h4>María Fernández</h4>
+          <time datetime="2026-04-20" style="font-size: 12px;">20 de abril de 2026</time>
+          <p>Venia protegido sin rasguño solo viene doblado de la parte de abajo tiene un golpe pero fuera de eso esta hermoso.</p>
+        </div>
+      </article>
+    </section>
+
+    
+    <section id="MasProductos" class="relacionados">
+      <aside>
+        <h2>Productos relacionados</h2>
+
+        <article>
+          <img src="AlasDeSangre.webp" alt="Libro relacionado 1: Alas de Sangre" height="200">
+         <figcaption><h3>Alas de Sangre, Rebecca Yarros</h3></figcaption>
+         <p>$45.999</p>
+        </article>
+
+        <article>
+          <img src="ElFamiliar.webp" alt="Libro relacionado 2: El Familiar" height="200">
+          <figcaption><h3>El Familiar, Leigh Bardugo</h3></figcaption>
+          <p>$57.999</p>
+        </article>
+      </aside>
+    </section>
+  
+  </main>
+
+
+  <footer>
+      <h3>Contacto</h3>
+      <section id="contacto" class="Contacto">
+        <p>Email: amannara@stbrendans.edu.ar</p>
+        <p>Teléfono: +5491167320277</p>
+      </section>
+
+      <h3>Ayuda</h3>
+      <a href="#">Preguntas frecuentes</a>
+      <a href="#">Cambios y devoluciones</a>
+
+      <h3>Medios de pago</h3>
+      <img src="visa.png" alt="Visa" height="25">
+      <p>Visa</p>
+
+      <img src="mastercard.png" alt="Mastercard" height="40">
+      <p>Mastercard</p>
+
+      <img src="paypal.png" alt="PayPal" height="55">
+      <p>PayPal</p>
+
+
+      <h3>Garantía</h3>
+      <p>Todos los productos tienen garantía oficial, de 30 días habiles. </p>
+   
+    </footer>
+</body>
+</html>

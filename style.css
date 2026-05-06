@@ -1,0 +1,8 @@
+.etiqueta-descuento{
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-left: 10px;
+}
